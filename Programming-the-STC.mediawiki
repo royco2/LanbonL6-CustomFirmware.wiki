@@ -19,11 +19,25 @@ To configure the STC you will need
 |-
 |}
 
-== Programs ==
+== Required Programs ==
 The IDE I used was just notepad++
 For the development compilation I used SDCC. A lot of the stuff online is written for Keil but as I have experience with 8051 and SDCC that was my preference.<br>
 The deployment looks like this;<br>
 C file > ihx file > hex file<br>
 
+I used the following commands to convert the files;<br>
+<pre>
+(Path to SDCC)\bin\sdcc -mmcs51 --iram-size 512 --verbose LanbonL6_customfirmware.c
+(Path to SDCC)\bin\packihx.exe LanbonL6_customfirmware.ihx > LanbonL6_customfirmware.hex
+</pre>
+
 Once the hex file is generated I used the standard STC programmer supplied by the manufacturer (though you could use the open source STC programmer)<br>
+
+== Programming process ==
+Once you hook up the Serial to USB, through to the main board, you will note that it will just load normally when switched on.<br>
+The programming occurs in the first few moments of boot (hence the need for a switch). The programmer will wait till it sees the device turn on then at boot load it will program the device.<br>
+The settings would be as follows;<br>
+[[https://user-images.githubusercontent.com/7377778/165714358-829877f4-f9e9-4836-b21d-c2a94dcf3908.png]]
+
+
 
