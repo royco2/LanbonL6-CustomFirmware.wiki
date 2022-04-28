@@ -1,5 +1,5 @@
 Welcome to the LanbonL6-CustomFirmware wiki!
-![IMG_20220428_172252](https://user-images.githubusercontent.com/7377778/165682289-fc8ca7ff-b26f-4dd2-8ae8-fb0a2a3ea3c8.jpg)
+[[https://user-images.githubusercontent.com/7377778/165682289-fc8ca7ff-b26f-4dd2-8ae8-fb0a2a3ea3c8.jpg | 200px]]
 
 The Lanbon L6 consists of 4 major components on the main board.
 The second board that connects to the mains.
