@@ -1,0 +1,20 @@
+To configure the STC you will need
+
+1. An on\off button for convenience when programming<br>
+2. A Serial to USB TTL adapter<br>
+3. An Ethernet cable with solid core strands<br>
+
+{| class="wikitable" style="margin:auto"
+|+ The following connections are required for configuration
+|-
+! Serial To USB TTL adapter !! Lanbon 6x2 header at back of main board
+|-
+| 5V || VCC 
+|-
+| GND || GND
+|-
+| TXD || RXD
+|-
+| RXD || TXD
+|-
+|}
