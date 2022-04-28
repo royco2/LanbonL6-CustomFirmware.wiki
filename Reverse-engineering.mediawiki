@@ -1,7 +1,7 @@
 The following diagrams are not 100% accurate as I have ignored the mosfets and just showed the general pin out;
 
 
-![image](https://user-images.githubusercontent.com/7377778/165684135-260a921b-3d7e-444c-a04a-954cd2c44726.png)
+[[https://user-images.githubusercontent.com/7377778/165684135-260a921b-3d7e-444c-a04a-954cd2c44726.png]]
 
 Pinout mapping STC15;
 
@@ -25,21 +25,43 @@ Pinout mapping STC15;
 | Led2 green || P2.0
 |-
 | Led2 blue || P3.6
-
+|-
+| relay0 || P3.3
+|-
+| relay1 || P3.4
+|-
+| relay2 || P3.5
+|- 
+| DIP SW 2 || P2.7
+|- 
+| DIP SW 3 || P0.3
+|- 
+| DIP SW 5 || P0.1
+|- 
+| DIP SW 6 || P0.0
+|- 
+| WiFi nReset || P1.1
+|-
+| WiFi nReload || P1.2
+|-
+| WiFi nReady || P1.3
+|-
+| Wifi\PC TXD || P3.0(RXD)
+|-
+| Wifi\PC RXD || P3.1(TXD)
+|-
 |}
 
+# Connectivity to Touch buttons from STC15;<br>
 
+Notes:<br>
+* May require pull-up register for powering on SC04A but managed to get by without pulling it up in the STC.<br>
+* Device requires to be reset to re-calcuate touch capacitance.<br>
 
-# Connectivity to Touch buttons from STC15;
+[[https://user-images.githubusercontent.com/7377778/165685671-aa583c48-99b1-47f4-84b0-4252752e9520.png]]
 
-Notes:
-* May require pull-up register for powering on SC04A but managed to get by without pulling it up in the STC.
-* Device requires to be reset to re-calcuate touch capacitance.
-
-![image](https://user-images.githubusercontent.com/7377778/165685671-aa583c48-99b1-47f4-84b0-4252752e9520.png)
-
-# Connectivity to HF-LPT200
-![image](https://user-images.githubusercontent.com/7377778/165686005-453d719a-70a7-42b6-919f-c6383c1520ce.png)
+# Connectivity to HF-LPT200<br>
+[[https://user-images.githubusercontent.com/7377778/165686005-453d719a-70a7-42b6-919f-c6383c1520ce.png]]
 
 
 
