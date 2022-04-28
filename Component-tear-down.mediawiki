@@ -1,9 +1,3 @@
-=Welcome to the LanbonL6-CustomFirmware wiki!=
-This project will cover converting the Lanbon L6 from proprietary firmware to opensource firmware. The components on the device are very china centric and it is hard to find easy explanations for using the components. 
-
-
-[[https://user-images.githubusercontent.com/7377778/165682289-fc8ca7ff-b26f-4dd2-8ae8-fb0a2a3ea3c8.jpg | 200px]]
-
 <p>The Lanbon L6 consists of 4 major components on the main board.<br>
 The second board has 3 major components and connects to the mains.</p>
 [[https://user-images.githubusercontent.com/7377778/165682446-165003d7-6103-4ea1-8125-59db5c4a3502.jpg]]
