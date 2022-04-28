@@ -18,3 +18,12 @@ To configure the STC you will need
 | RXD || TXD
 |-
 |}
+
+== Programs ==
+The IDE I used was just notepad++
+For the development compilation I used SDCC. A lot of the stuff online is written for Keil but as I have experience with 8051 and SDCC that was my preference.<br>
+The deployment looks like this;<br>
+C file > ihx file > hex file<br>
+
+Once the hex file is generated I used the standard STC programmer supplied by the manufacturer (though you could use the open source STC programmer)<br>
+
