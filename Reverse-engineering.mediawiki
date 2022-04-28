@@ -58,10 +58,11 @@ Notes:<br>
 * May require pull-up register for powering on SC04A but managed to get by without pulling it up in the STC.<br>
 * Device requires to be reset to re-calcuate touch capacitance.<br>
 
-[[https://user-images.githubusercontent.com/7377778/165685671-aa583c48-99b1-47f4-84b0-4252752e9520.png]]
+# Connectivity to Relays<br>
+These require the pull-up register on the STA to be configured in PUSH-PULL mode. Otherwise the ports will not function correctly.
 
 # Connectivity to HF-LPT200<br>
-[[https://user-images.githubusercontent.com/7377778/165686005-453d719a-70a7-42b6-919f-c6383c1520ce.png]]
+Work in progress... So far cant connect to serial interface to configure the device...
 
 
 
