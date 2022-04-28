@@ -1,4 +1,4 @@
-The following diagrams are not 100% accurate as I have ignored the mosfets and just showed the general pin out;
+The following diagrams are not 100% accurate as I have ignored the mosfets and just showed the general pin out;<br>
 
 
 [[https://user-images.githubusercontent.com/7377778/165684135-260a921b-3d7e-444c-a04a-954cd2c44726.png]]
@@ -52,16 +52,16 @@ Pinout mapping STC15;
 |-
 |}
 
-# Connectivity to Touch buttons from STC15;<br>
+== Connectivity to Touch buttons from STC15==
 
 Notes:<br>
 * May require pull-up register for powering on SC04A but managed to get by without pulling it up in the STC.<br>
 * Device requires to be reset to re-calcuate touch capacitance.<br>
 
-# Connectivity to Relays<br>
+== Connectivity to Relays ==
 These require the pull-up register on the STA to be configured in PUSH-PULL mode. Otherwise the ports will not function correctly.
 
-# Connectivity to HF-LPT200<br>
+== Connectivity to HF-LPT200 ==
 Work in progress... So far cant connect to serial interface to configure the device...
 
 
