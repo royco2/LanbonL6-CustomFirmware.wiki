@@ -1,0 +1,49 @@
+The following diagrams are not 100% accurate as I have ignored the mosfets and just showed the general pin out;
+
+
+![image](https://user-images.githubusercontent.com/7377778/165684135-260a921b-3d7e-444c-a04a-954cd2c44726.png)
+
+Pinout mapping STC15;
+
+{| class="wikitable" style="margin:auto"
+|+ Caption text
+|-
+! Device !! STC PIN 
+|-
+| Led0 green || P2.2
+|-
+| Led0 blue || P2.5 
+|-
+| Led1 red || P1.4 
+|-
+| Led1 green || P2.1
+|-
+| Led1 blue || P2.3
+|-
+| Led2 red || P3.7
+|-
+| Led2 green || P2.0
+|-
+| Led2 blue || P3.6
+
+|}
+
+
+
+# Connectivity to Touch buttons from STC15;
+
+Notes:
+* May require pull-up register for powering on SC04A but managed to get by without pulling it up in the STC.
+* Device requires to be reset to re-calcuate touch capacitance.
+
+![image](https://user-images.githubusercontent.com/7377778/165685671-aa583c48-99b1-47f4-84b0-4252752e9520.png)
+
+# Connectivity to HF-LPT200
+![image](https://user-images.githubusercontent.com/7377778/165686005-453d719a-70a7-42b6-919f-c6383c1520ce.png)
+
+
+
+
+
+
+
